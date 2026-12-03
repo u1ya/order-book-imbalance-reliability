@@ -1,0 +1,12 @@
+[
+  {
+    "ticker": "AAPL",
+    "source_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AAPL_2012-06-21_5.zip",
+    "sha256": "46419dd0d6106be5fcf43600ccd08b2baa5d4cfb76284f1c58773537a3adac50"
+  },
+  {
+    "ticker": "INTC",
+    "source_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_INTC_2012-06-21_5.zip",
+    "sha256": "2c76234e46906591598b893c5bab853f67e956c1520171b36f7df644dc35c96e"
+  }
+]

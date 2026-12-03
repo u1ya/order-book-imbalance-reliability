@@ -1,0 +1,18 @@
+{
+  "date": "2012-06-21",
+  "tickers": ["AAPL", "INTC"],
+  "levels": 5,
+  "start": 34200,
+  "end": 57600,
+  "split_fractions": [0.0, 0.50, 0.65, 0.80, 1.0],
+  "split_names": ["train", "validation", "calibration", "test"],
+  "lookback": 50,
+  "horizons": [10, 50, 100],
+  "primary_horizon": 50,
+  "C_grid": [0.1, 1.0, 10.0],
+  "temperature_bounds": [0.25, 4.0],
+  "confidence_edges": [0.3333333333, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0000000001],
+  "coverage_thresholds": [0.0, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "test_blocks": 5,
+  "seed": 42
+}

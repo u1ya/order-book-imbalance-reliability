@@ -1,0 +1,3 @@
+ticker,rows,book_rows,levels,first_second,last_second,decreasing_times,missing_values,equal_adjacent_times,repeated_book_rows,exact_pair_duplicates,dummy_rows,invalid_price_rows,negative_volume_rows,zero_depth_rows,bad_level_rows,locked_or_crossed_rows,paused_rows,invalid_rows,alignment_execution_checks,alignment_mismatches,event_1,event_2,event_3,event_4,event_5,event_6,event_7
+AAPL,301587,301587,5,34200.004241176,57599.913117637,0,0,14194,11332,182,0,0,0,0,0,0,0,0,11555,0,143822,2324,120451,23658,11332,0,0
+INTC,581030,581030,5,34200.005742728,57599.948441634,0,0,51189,3559,171,0,0,0,0,0,0,0,0,27503,0,283287,7863,257397,28924,3559,0,0

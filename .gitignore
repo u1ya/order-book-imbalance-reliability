@@ -1,0 +1,8 @@
+data/raw/
+data/downloads/
+.deps/
+.venv/
+__pycache__/
+.pytest_cache/
+.mplconfig/
+reports/predictions_*.csv.gz
